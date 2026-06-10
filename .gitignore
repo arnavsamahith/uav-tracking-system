@@ -1,0 +1,9 @@
+# Exclude arduino folder as requested
+arduino/
+
+# Python cache and temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
